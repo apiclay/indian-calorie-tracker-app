@@ -1,0 +1,38 @@
+# Dependencies and build output (never commit these)
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Local environment files: your own App ID lives here
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# Keys and certificates (never commit these)
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+
+# Recordings and scratch files
+*.mov
+*.mp4
+*.zip
